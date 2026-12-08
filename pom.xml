@@ -10,12 +10,12 @@
 
     <groupId>uk.gov.moj.cpp.staging.dcs</groupId>
     <artifactId>stagingdcs-parent</artifactId>
-    <version>17.103.19-SNAPSHOT</version>
+    <version>17.103.19-CHD-2208-SNAPSHOT</version>
     <properties>
         <mvn.site.url>file://${project.build.directory}/site</mvn.site.url>
         <commons-dbutils.version>1.6</commons-dbutils.version>
         <jgitflow.maven.developBranchName>main</jgitflow.maven.developBranchName>
-        <coredomain.version>17.103.14</coredomain.version>
+        <coredomain.version>17.104.7-CHD-2208-SNAPSHOT</coredomain.version>
         <progression.version>17.104.321</progression.version>
         <referencedata.version>17.104.149</referencedata.version>
         <defence.version>17.0.94</defence.version>
